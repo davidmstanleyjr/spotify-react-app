@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { getAccessToken, spotifyRequest } from './spotify.js';
 
 export default function Player({ track }) {
